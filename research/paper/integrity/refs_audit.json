@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-10-05T09:56:31.698Z",
-  "n": 32,
+  "checked_at": "2026-12-20T07:26:29.139Z",
+  "n": 35,
   "refs": [
     {
       "key": "lin-etal-2018-nl2bash",
@@ -41,7 +41,7 @@
           ],
           "year": 2018,
           "venue": "International Conference on Language Resources and Evaluation",
-          "doi": "10.63317/42er6x4bacdf",
+          "doi": "10.48550/arXiv.1802.08979",
           "s2_status": "S2_VERIFIED"
         }
       ],
@@ -226,7 +226,8 @@
             "yang"
           ],
           "year": 2026,
-          "venue": "",
+          "venue": "arXiv.org",
+          "doi": "10.48550/arXiv.2608.13547",
           "s2_status": "S2_VERIFIED"
         }
       ],
@@ -360,7 +361,7 @@
             "zhang"
           ],
           "year": 2026,
-          "venue": "",
+          "venue": "Proceedings of the ACM on Software Engineering",
           "doi": "10.1145/3832094",
           "s2_status": "S2_VERIFIED"
         }
@@ -379,6 +380,158 @@
           "authors_match": true,
           "author_count": "10 vs bib 10",
           "year_match": true
+        }
+      ],
+      "exists": true
+    },
+    {
+      "key": "spiess2025calibration",
+      "bib": {
+        "title": "Calibration and Correctness of Language Models for Code",
+        "authors": [
+          "spiess",
+          "gros",
+          "pai",
+          "pradel",
+          "rabin",
+          "alipour",
+          "jha",
+          "devanbu",
+          "ahmed"
+        ],
+        "year": "2025",
+        "venue": "Proceedings of the IEEE/ACM 47th International Conference on Software Engineering (ICSE)",
+        "pages": "540--552",
+        "doi": "10.1109/ICSE55347.2025.00040"
+      },
+      "sources": [
+        {
+          "src": "crossref",
+          "url": "https://api.crossref.org/works/10.1109%2FICSE55347.2025.00040",
+          "title": "Calibration and Correctness of Language Models for Code",
+          "authors": [
+            "spiess",
+            "gros",
+            "pai",
+            "pradel",
+            "rabin",
+            "alipour",
+            "jha",
+            "devanbu",
+            "ahmed"
+          ],
+          "year": 2025,
+          "venue": "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)",
+          "pages": "540-552"
+        },
+        {
+          "src": "s2",
+          "url": "https://www.semanticscholar.org/paper/65b59f4ffae4f5b9e5d63fc1d11bf9ca7f7df34d",
+          "title": "Calibration and Correctness of Language Models for Code",
+          "authors": [
+            "spiess",
+            "gros",
+            "pai",
+            "pradel",
+            "rabin",
+            "alipour",
+            "jha",
+            "devanbu",
+            "ahmed"
+          ],
+          "year": 2024,
+          "venue": "International Conference on Software Engineering",
+          "doi": "10.1109/ICSE55347.2025.00040",
+          "s2_status": "S2_VERIFIED"
+        }
+      ],
+      "checks": [
+        {
+          "src": "crossref",
+          "title_match": true,
+          "authors_match": true,
+          "author_count": "9 vs bib 9",
+          "year_match": true
+        },
+        {
+          "src": "s2",
+          "title_match": true,
+          "authors_match": true,
+          "author_count": "9 vs bib 9",
+          "year_match": false
+        }
+      ],
+      "exists": true
+    },
+    {
+      "key": "zhang-etal-2022-pre-trained",
+      "bib": {
+        "title": "Are Pre-trained Transformers Robust in Intent Classification? A Missing Ingredient in Evaluation of Out-of-Scope Intent Detection",
+        "authors": [
+          "zhang",
+          "hashimoto",
+          "wan",
+          "liu",
+          "liu",
+          "xiong",
+          "yu"
+        ],
+        "year": "2022",
+        "venue": "Proceedings of the 4th Workshop on NLP for Conversational AI",
+        "pages": "12--20",
+        "doi": "10.18653/v1/2022.nlp4convai-1.2"
+      },
+      "sources": [
+        {
+          "src": "crossref",
+          "url": "https://api.crossref.org/works/10.18653%2Fv1%2F2022.nlp4convai-1.2",
+          "title": "Are Pre-trained Transformers Robust in Intent Classification? A Missing Ingredient in Evaluation of Out-of-Scope Intent Detection",
+          "authors": [
+            "zhang",
+            "hashimoto",
+            "wan",
+            "liu",
+            "liu",
+            "xiong",
+            "yu"
+          ],
+          "year": 2022,
+          "venue": "Proceedings of the 4th Workshop on NLP for Conversational AI",
+          "pages": "12-20"
+        },
+        {
+          "src": "s2",
+          "url": "https://www.semanticscholar.org/paper/b95661e3aa15f0d1735964951a20c6d036cc7b3a",
+          "title": "Are Pre-trained Transformers Robust in Intent Classification? A Missing Ingredient in Evaluation of Out-of-Scope Intent Detection",
+          "authors": [
+            "zhang",
+            "hashimoto",
+            "wan",
+            "liu",
+            "liu",
+            "xiong",
+            "yu"
+          ],
+          "year": 2021,
+          "venue": "NLP4CONVAI",
+          "doi": "10.48550/arXiv.2106.04564",
+          "s2_status": "S2_VERIFIED"
+        }
+      ],
+      "checks": [
+        {
+          "src": "crossref",
+          "title_match": true,
+          "authors_match": true,
+          "author_count": "7 vs bib 7",
+          "year_match": true
+        },
+        {
+          "src": "s2",
+          "title_match": true,
+          "authors_match": true,
+          "author_count": "7 vs bib 7",
+          "year_match": false
         }
       ],
       "exists": true
@@ -431,7 +584,7 @@
           ],
           "year": 2020,
           "venue": "Conference on Empirical Methods in Natural Language Processing",
-          "doi": "10.18653/v1/2020.emnlp-main.745",
+          "doi": "10.48550/arXiv.2010.06595",
           "s2_status": "S2_VERIFIED"
         }
       ],
@@ -618,6 +771,7 @@
           ],
           "year": 2020,
           "venue": "Neural Information Processing Systems",
+          "doi": "10.48550/arXiv.2002.10957",
           "s2_status": "S2_VERIFIED"
         }
       ],
@@ -680,6 +834,7 @@
           ],
           "year": 2017,
           "venue": "International Conference on Machine Learning",
+          "doi": "10.48550/arXiv.1706.04599",
           "s2_status": "S2_VERIFIED"
         }
       ],
@@ -982,6 +1137,7 @@
           ],
           "year": 2017,
           "venue": "Neural Information Processing Systems",
+          "doi": "10.48550/arXiv.1705.08500",
           "s2_status": "S2_VERIFIED"
         }
       ],
@@ -1165,6 +1321,7 @@
           ],
           "year": 2016,
           "venue": "International Conference on Learning Representations",
+          "doi": "10.48550/arXiv.1610.02136",
           "s2_status": "S2_VERIFIED"
         }
       ],
@@ -1225,7 +1382,7 @@
           ],
           "year": 2020,
           "venue": "Annual Meeting of the Association for Computational Linguistics",
-          "doi": "10.18653/v1/2020.acl-main.503",
+          "doi": "10.48550/arXiv.2006.09462",
           "s2_status": "S2_VERIFIED"
         }
       ],
@@ -1389,6 +1546,66 @@
           "authors_match": true,
           "author_count": "3 vs bib 3",
           "year_match": true
+        }
+      ],
+      "exists": true
+    },
+    {
+      "key": "stengel-eskin2023calibrated",
+      "bib": {
+        "title": "Calibrated Interpretation: Confidence Estimation in Semantic Parsing",
+        "authors": [
+          "stengel eskin",
+          "van durme"
+        ],
+        "year": "2023",
+        "venue": "Transactions of the Association for Computational Linguistics",
+        "volume": "11",
+        "pages": "1213--1231",
+        "doi": "10.1162/tacl_a_00598"
+      },
+      "sources": [
+        {
+          "src": "crossref",
+          "url": "https://api.crossref.org/works/10.1162%2Ftacl_a_00598",
+          "title": "Calibrated Interpretation: Confidence Estimation in Semantic Parsing",
+          "authors": [
+            "stengel eskin",
+            "van durme"
+          ],
+          "year": 2023,
+          "venue": "Transactions of the Association for Computational Linguistics",
+          "volume": "11",
+          "pages": "1213-1231"
+        },
+        {
+          "src": "s2",
+          "url": "https://www.semanticscholar.org/paper/c428f1621f79925311082d8d7425dd4d50cd64ed",
+          "title": "Calibrated Interpretation: Confidence Estimation in Semantic Parsing",
+          "authors": [
+            "stengel eskin",
+            "durme"
+          ],
+          "year": 2022,
+          "venue": "Transactions of the Association for Computational Linguistics",
+          "doi": "10.1162/tacl_a_00598",
+          "s2_status": "S2_VERIFIED"
+        }
+      ],
+      "checks": [
+        {
+          "src": "crossref",
+          "title_match": true,
+          "authors_match": true,
+          "author_count": "2 vs bib 2",
+          "year_match": true
+        },
+        {
+          "src": "s2",
+          "title_match": true,
+          "authors_match": false,
+          "author_count": "2 vs bib 2",
+          "year_match": false
         }
       ],
       "exists": true
@@ -1918,6 +2135,7 @@
           ],
           "year": 2020,
           "venue": "International Conference on Artificial Intelligence and Statistics",
+          "doi": "10.48550/arXiv.2012.08668",
           "s2_status": "S2_VERIFIED"
         }
       ],

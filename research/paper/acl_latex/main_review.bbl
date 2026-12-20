@@ -1,4 +1,4 @@
-\begin{thebibliography}{32}
+\begin{thebibliography}{35}
 \providecommand{\natexlab}[1]{#1}
 
 \bibitem[{Agarwal et~al.(2020)Agarwal, Barroso, Chakraborti, Dow, Fadnis,
@@ -174,6 +174,22 @@ Oleg Somov and Elena Tutubalina. 2025.
 \newblock In \emph{Proceedings of the {AAAI} Conference on Artificial
   Intelligence}, volume~39, pages 25137--25145.
 
+\bibitem[{Spiess et~al.(2025)Spiess, Gros, Pai, Pradel, Rabin, Alipour, Jha,
+  Devanbu, and Ahmed}]{spiess2025calibration}
+Claudio Spiess, David Gros, Kunal~Suresh Pai, Michael Pradel, Md~Rafiqul~Islam
+  Rabin, Amin Alipour, Susmit Jha, Prem Devanbu, and Toufique Ahmed. 2025.
+\newblock \href {https://doi.org/10.1109/ICSE55347.2025.00040} {Calibration and
+  correctness of language models for code}.
+\newblock In \emph{2025 {IEEE/ACM} 47th International Conference on Software
+  Engineering ({ICSE})}, pages 540--552.
+
+\bibitem[{Stengel-Eskin and Van~Durme(2023)}]{stengel-eskin2023calibrated}
+Elias Stengel-Eskin and Benjamin Van~Durme. 2023.
+\newblock \href {https://doi.org/10.1162/tacl_a_00598} {Calibrated
+  interpretation: Confidence estimation in semantic parsing}.
+\newblock \emph{Transactions of the Association for Computational Linguistics},
+  11:1213--1231.
+
 \bibitem[{Traub et~al.(2024)Traub, Bungert, L{\"u}th, Baumgartner, Maier-Hein,
   Maier-Hein, and J{\"a}ger}]{traub2024overcoming}
 Jeremias Traub, Till~J. Bungert, Carsten~T. L{\"u}th, Michael Baumgartner,
@@ -239,10 +255,21 @@ Bianca Zadrozny and Charles Elkan. 2002.
 \newblock In \emph{Proceedings of the Eighth {ACM} {SIGKDD} International
   Conference on Knowledge Discovery and Data Mining}, pages 694--699. ACM.
 
-\bibitem[{Zhang et~al.(2022)Zhang, Liu, Xia, Treude, Zou, Lo, and
+\bibitem[{Zhang et~al.(2022{\natexlab{a}})Zhang, Hashimoto, Wan, Liu, Liu,
+  Xiong, and Yu}]{zhang-etal-2022-pre-trained}
+Jianguo Zhang, Kazuma Hashimoto, Yao Wan, Zhiwei Liu, Ye~Liu, Caiming Xiong,
+  and Philip Yu. 2022{\natexlab{a}}.
+\newblock \href {https://doi.org/10.18653/v1/2022.nlp4convai-1.2} {Are
+  pre-trained transformers robust in intent classification? a missing
+  ingredient in evaluation of out-of-scope intent detection}.
+\newblock In \emph{Proceedings of the 4th Workshop on {NLP} for Conversational
+  {AI}}, pages 12--20, Dublin, Ireland. Association for Computational
+  Linguistics.
+
+\bibitem[{Zhang et~al.(2022{\natexlab{b}})Zhang, Liu, Xia, Treude, Zou, Lo, and
   Zheng}]{zhang2022shellfusion}
 Neng Zhang, Chao Liu, Xin Xia, Christoph Treude, Ying Zou, David Lo, and Zibin
-  Zheng. 2022.
+  Zheng. 2022{\natexlab{b}}.
 \newblock \href {https://doi.org/10.1145/3510003.3510131} {{ShellFusion}:
   Answer generation for shell programming tasks via knowledge fusion}.
 \newblock In \emph{Proceedings of the 44th International Conference on Software

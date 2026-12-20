@@ -27,10 +27,11 @@ destructive commands for benign requests. Two annotators' labels agree ($\kappa=
 \section{Introduction}
 
 Natural-language shell assistance can lower the barrier to command-line tools, but a wrong command can
-destroy data. Research since NL2Bash \citep{lin-etal-2018-nl2bash} has mostly generated commands: neural
-translation (the NLC2CMD competition, \citealp{agarwal2021nlc2cmd}), then large language model (LLM)
-systems (NL2SH; \citealp{westenfelder2025nl2sh}), most recently trained with reinforcement learning on
-static-analysis rewards (BashCoder-R1; \citealp{yu2026bashcoderr1}). Retrieving commands instead of generating
+destroy data. Research since NL2Bash \citep{lin-etal-2018-nl2bash} has mostly generated commands, now with
+large language models (LLMs): NL2SH \citep{westenfelder2025nl2sh} improves LLM translation and its evaluation,
+and BashCoder-R1 \citep{yu2026bashcoderr1} trains with reinforcement learning on static-analysis rewards. For
+generators the reliability question has been asked directly: code LLMs are poorly calibrated out of the box,
+and standard rescaling improves it \citep{spiess2025calibration}. Retrieving commands instead of generating
 them is an older alternative, tested in NLC2CMD \citep{agarwal2021nlc2cmd} and developed in ShellFusion
 \citep{zhang2022shellfusion}. Retrieval over a fixed command list cannot invent a command, and a small lexical retriever runs offline and
 deterministically, so queries need not leave the user's machine and every answer is a record from a fixed
@@ -81,8 +82,13 @@ generative system, so our comparison with generation is conceptual.
 \paragraph{Reliability.} We draw on calibration \citep{guo2017calibration,naeini2015ece}, post-hoc
 recalibration \citep{zadrozny2002isotonic,platt2000probabilistic,zadrozny2001binning}, selective classification
 and its risk-coverage metrics \citep{geifman2017selective,geifman2019aurc,traub2024overcoming}, and out-of-distribution (OOD) detection
-from confidence scores \citep{hendrycks2017baseline}. The closest task framing is intent classification with
-out-of-scope queries \citep{larson-etal-2019-evaluation}; the closest methods are learned calibrators for
+from confidence scores \citep{hendrycks2017baseline}. Calibration has been measured for semantic parsers
+\citep{stengel-eskin2023calibrated} and, closest to us, for code LLMs \citep{spiess2025calibration}, whose
+confidences improve with standard rescaling; those studies concern generators, and we ask the same
+question of a retriever's displayed score. The closest task framing is intent classification with
+out-of-scope queries \citep{larson-etal-2019-evaluation}; pre-trained intent classifiers are vulnerable to
+requests that are in-domain but out-of-scope \citep{zhang-etal-2022-pre-trained}, a case our general-domain
+external check does not test. The closest methods are learned calibrators for
 abstention under domain shift \citep{kamath-etal-2020-selective} and confidence estimation for mapping language to
 programs \citep{dong-etal-2018-confidence}. In text-to-SQL, selective classifiers mostly catch irrelevant questions
 rather than wrong queries \citep{somov2025texttosql}, which our out-of-scope breakdown echoes (\S\ref{sec:ood}).
