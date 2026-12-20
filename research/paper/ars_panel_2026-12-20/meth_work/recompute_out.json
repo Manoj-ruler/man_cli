@@ -1,0 +1,72 @@
+{
+  "v0.1": {
+    "n_all": 150,
+    "statuses": {
+      "CORRECT": 93,
+      "INCORRECT": 28,
+      "AMBIGUOUS_CORRECT": 4,
+      "OOD_FALSE_ACCEPT": 11,
+      "OOD_CORRECT_REJECTION": 4,
+      "AMBIGUOUS_INCORRECT": 10
+    },
+    "accuracy_all": "101/150",
+    "wrong": 49,
+    "wrong_canonical": 0,
+    "mean_conf_wrong": 86.06,
+    "wrong_at_100": "22/49",
+    "share_conf100_all": 0.733,
+    "n_noncontrol": 125,
+    "ece_raw_noncontrol": 0.323,
+    "ece_iso_noncontrol": 0.0692,
+    "rel_reduction": 0.7856,
+    "noise_floor_with_raw_confidences_mean": 0.0341,
+    "noise_floor_raw_p95": 0.0532,
+    "top_bin_share": 0.768,
+    "top_bin_acc": 0.698,
+    "top_bin_mean_conf": 0.994,
+    "ood_n": 15,
+    "ood_hits": 0,
+    "ood_conf_max": 0.99,
+    "ood_conf_zero": 4,
+    "refit_bootstrap_reduction_ci95": [
+      0.2878,
+      0.8606
+    ],
+    "refit_valid": 2000
+  },
+  "v0.2": {
+    "n_all": 209,
+    "statuses": {
+      "CORRECT": 93,
+      "INCORRECT": 28,
+      "AMBIGUOUS_CORRECT": 27,
+      "OOD_FALSE_ACCEPT": 33,
+      "OOD_CORRECT_REJECTION": 17,
+      "AMBIGUOUS_INCORRECT": 11
+    },
+    "accuracy_all": "137/209",
+    "wrong": 72,
+    "wrong_canonical": 0,
+    "mean_conf_wrong": 79.5,
+    "wrong_at_100": "23/72",
+    "share_conf100_all": 0.612,
+    "n_noncontrol": 184,
+    "ece_raw_noncontrol": 0.2926,
+    "ece_iso_noncontrol": 0.063,
+    "rel_reduction": 0.7847,
+    "noise_floor_with_raw_confidences_mean": 0.0317,
+    "noise_floor_raw_p95": 0.0514,
+    "top_bin_share": 0.63,
+    "top_bin_acc": 0.733,
+    "top_bin_mean_conf": 0.994,
+    "ood_n": 50,
+    "ood_hits": 0,
+    "ood_conf_max": 0.99,
+    "ood_conf_zero": 17,
+    "refit_bootstrap_reduction_ci95": [
+      0.4234,
+      0.8746
+    ],
+    "refit_valid": 2000
+  }
+}

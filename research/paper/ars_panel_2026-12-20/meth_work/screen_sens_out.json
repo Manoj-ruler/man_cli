@@ -1,0 +1,32 @@
+{
+  "v0.2_noncontrol": {
+    "n": 184,
+    "ece_raw": 0.2926,
+    "ece_iso": 0.063,
+    "reduction": 0.7847
+  },
+  "v0.2_noncontrol_minus_35_added_OOD": {
+    "n": 149,
+    "ece_raw": 0.2669,
+    "ece_iso": 0.0727,
+    "reduction": 0.7278
+  },
+  "v0.2_noncontrol_minus_all_59_added": {
+    "n": 125,
+    "ece_raw": 0.323,
+    "ece_iso": 0.0485,
+    "reduction": 0.8498
+  },
+  "added_ood": {
+    "n": 35,
+    "n_added_amb": 24,
+    "conf_max": 0.92,
+    "conf_eq0": 13,
+    "conf_ge_0p9": 1
+  },
+  "orig_ood_v02": {
+    "n": 15,
+    "conf_ge_0p9": 2,
+    "conf_eq1": 0
+  }
+}

@@ -1,0 +1,35 @@
+### Acronym check (advisory; no reply needed)
+Coverage: body (partial)
+Not in this input: English abstract, Chinese abstract.
+Not checked:
+- Body, line 83: OOD (the initials before its parentheses do not spell it)
+- Body, line 325: MiniLM (the initials before its parentheses do not spell it)
+- Body, line 624: BM25 (the initials before its parentheses do not spell it)
+
+| Scope | Line | Rule | Acronym | Uses |
+|---|---|---|---|---|
+| Body | 2 | Not defined | ONLY | 1 |
+| Body | 5 | Not defined | LOG | 2 |
+| Body | 20 | Not defined | AI | 19 |
+| Body | 32 | Not defined | NL2SH | 2 |
+| Body | 59 | Not defined | AUGRC | 8 |
+| Body | 59 | Not defined | AURC | 6 |
+| Body | 67 | Not defined | IDF | 1 |
+| Body | 67 | Not defined | TF | 1 |
+| Body | 71 | Not defined | TLDR | 1 |
+| Body | 74 | Not defined | CLAI | 1 |
+| Body | 87 | Not defined | SQL | 1 |
+| Body | 97 | Not defined | ASCII | 1 |
+| Body | 104 | Not defined | POSIX | 2 |
+| Body | 116 | Defined after first use | ECE | 30 |
+| Body | 120 | Not defined | NEEDS | 1 |
+| Body | 357 | Not defined | OS | 2 |
+| Body | 416 | Not defined | ACL | 2 |
+| Body | 485 | Not defined | LEDGER | 1 |
+| Body | 499 | Not defined | BY | 2 |
+| Body | 499 | Not defined | CC | 2 |
+| Body | 500 | Not defined | ONNX | 1 |
+| Body | 502 | Not defined | CPU | 1 |
+| Body | 502 | Not defined | GPU | 1 |
+| Body | 502 | Not defined | MIT | 1 |
+| Body | 697 | Not defined | CLI | 1 |
