@@ -260,7 +260,7 @@ Bianca Zadrozny and Charles Elkan. 2002.
 Jianguo Zhang, Kazuma Hashimoto, Yao Wan, Zhiwei Liu, Ye~Liu, Caiming Xiong,
   and Philip Yu. 2022{\natexlab{a}}.
 \newblock \href {https://doi.org/10.18653/v1/2022.nlp4convai-1.2} {Are
-  pre-trained transformers robust in intent classification? a missing
+  pre-trained transformers robust in intent classification? {A} missing
   ingredient in evaluation of out-of-scope intent detection}.
 \newblock In \emph{Proceedings of the 4th Workshop on {NLP} for Conversational
   {AI}}, pages 12--20, Dublin, Ireland. Association for Computational

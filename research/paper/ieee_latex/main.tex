@@ -1,0 +1,39 @@
+% IEEE conference version of the TermAssist paper. The text is generated from the audited ACL sources
+% by make_ieee.js (content.tex, ack.tex, references_ieee.bib, refs_order.tex): edit ../acl_latex and
+% regenerate; do not edit the generated files. Build with build.sh.
+%
+% Not yet fixed, because the venue is not named: the page limit, the paper size (A4 assumed, as in the
+% sample paper from the same college), the review type (names shown here), and the author list.
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[nocompress]{cite}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{microtype}
+\graphicspath{{../acl_latex/}}
+
+% Tool-identity macros, as in ../acl_latex/main.tex (camera-ready values).
+\newcommand{\toolname}{TermAssist}
+\newcommand{\toolhost}{an npm package}
+\newcommand{\toolnote}{}
+\newcommand{\authorrel}{the author}
+\newcommand{\qid}[1]{TA-B#1}
+
+\title{Confidently Wrong: Auditing and Recalibrating the Confidence of a Shipped
+Natural-Language-to-Shell Command Retriever}
+
+% Author block in the IEEE template's layout: name; organization; city, country; email or ORCID.
+\author{\IEEEauthorblockN{Manoj Kumar Gaddam}
+\IEEEauthorblockA{\textit{SRKR Engineering College}\\
+Bhimavaram, India\\
+manojgaddam133@gmail.com}}
+
+\begin{document}
+\bstctlcite{IEEEexample:BSTcontrol}
+\maketitle
+\input{refs_order}
+\input{content}
+\end{document}
