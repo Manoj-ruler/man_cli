@@ -213,10 +213,10 @@ Wenhui Wang, Furu Wei, Li~Dong, Hangbo Bao, Nan Yang, and Ming Zhou. 2020.
 \newblock In \emph{Advances in Neural Information Processing Systems},
   volume~33, pages 5776--5788.
 
-\bibitem[{Westenfelder et~al.(2025)Westenfelder, Hemberg, Tulla, Moskal,
-  O'Reilly, and Chiricescu}]{westenfelder2025nl2sh}
-Finnian Westenfelder, Erik Hemberg, Miguel Tulla, Stephen Moskal, Una-May
-  O'Reilly, and Silviu Chiricescu. 2025.
+\bibitem[{Westenfelder et~al.(2025)Westenfelder, Hemberg, Moskal, O'Reilly, and
+  Chiricescu}]{westenfelder2025nl2sh}
+Finnian Westenfelder, Erik Hemberg, Stephen Moskal, Una-May O'Reilly, and
+  Silviu Chiricescu. 2025.
 \newblock \href {https://doi.org/10.18653/v1/2025.naacl-long.555}
   {{LLM}-supported natural language to {B}ash translation}.
 \newblock In \emph{Proceedings of the 2025 Conference of the Nations of the

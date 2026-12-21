@@ -14,6 +14,10 @@
 \usepackage{amssymb}
 \usepackage{microtype}
 \graphicspath{{../acl_latex/}}
+% Space around floats: IEEE sets table titles above tables, so stacked full-width tables (for example
+% Tables VIII and IX) need a clear gap between one table's last row and the next table's title.
+\setlength{\dblfloatsep}{18pt plus 4pt minus 2pt}
+\setlength{\floatsep}{14pt plus 4pt minus 2pt}
 
 % Tool-identity macros, as in ../acl_latex/main.tex (camera-ready values).
 \newcommand{\toolname}{TermAssist}

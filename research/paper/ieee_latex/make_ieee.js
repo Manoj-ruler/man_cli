@@ -75,6 +75,25 @@ must(!tex.includes('\\S\\ref'), 'a section-sign reference remains');
 must(tex.includes('\\input{table_sensitivity}'), 'sensitivity table input not found');
 tex = tex.replace('\\input{table_sensitivity}', '\\input{../acl_latex/table_sensitivity}');
 
+// 3c. IEEE puts table titles ABOVE tables (figure captions stay below). The ACL source sets them below, so
+//     in every table environment whose \caption follows the tabular, move the \caption{...} (balanced braces)
+//     and its \label to the top of the float, after \centering / \small.
+const grab = (s, i) => { let d = 0, j = s.indexOf('{', i); for (; j < s.length; j++) { if (s[j] === '{') d++; else if (s[j] === '}' && --d === 0) return j + 1; } return -1; };
+let nMoved = 0;
+tex = tex.replace(/\\begin\{(table\*?)\}(\[[^\]]*\])?([\s\S]*?)\\end\{\1\}/g, (whole, env, pos, inner) => {
+  const ic = inner.indexOf('\\caption{'), it = inner.indexOf('\\begin{tabular}');
+  if (ic < 0 || it < 0 || ic < it) return whole;
+  const ce = grab(inner, ic); must(ce > 0, 'unbalanced caption in a table');
+  let take = inner.slice(ic, ce), rest = inner.slice(0, ic) + inner.slice(ce);
+  const lm = /\s*\\label\{[^}]*\}/.exec(rest.slice(ic));
+  if (lm && lm.index === 0) { take += '\n  ' + lm[0].trim(); rest = rest.slice(0, ic) + rest.slice(ic + lm[0].length); }
+  const anchor = /^\s*\\centering\s*\n(\s*\\(small|footnotesize)\s*\n)?/.exec(rest);
+  must(anchor, 'table without \\centering at its top');
+  nMoved++;
+  return `\\begin{${env}}${pos || ''}${anchor[0]}  ${take}\n${rest.slice(anchor[0].length)}\\end{${env}}`;
+});
+must(nMoved >= 8, `only ${nMoved} table captions moved`);
+
 // 4. order of parts: body, appendices, acknowledgment, references
 const iAck = tex.indexOf('\\aiacknowledgements'), iBib = tex.indexOf('\\bibliography{references}'), iApp = tex.indexOf('\\appendix');
 must(iAck > 0 && iBib > iAck && iApp > iBib, 'acknowledgement / bibliography / appendix markers not in the expected order');

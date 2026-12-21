@@ -42,8 +42,8 @@ C.~Spiess \emph{et~al.}, ``Calibration and correctness of language models for
   Engineering ({ICSE})}, 2025, pp. 540--552.
 
 \bibitem{westenfelder2025nl2sh}
-F.~Westenfelder, E.~Hemberg, M.~Tulla, S.~Moskal, U.-M. O'Reilly, and
-  S.~Chiricescu, ``{LLM}-supported natural language to {B}ash translation,'' in
+F.~Westenfelder, E.~Hemberg, S.~Moskal, U.-M. O'Reilly, and S.~Chiricescu,
+  ``{LLM}-supported natural language to {B}ash translation,'' in
   \emph{Proceedings of the 2025 Conference of the Nations of the Americas
   Chapter of the Association for Computational Linguistics: Human Language
   Technologies (Volume 1: Long Papers)}.\hskip 1em plus 0.5em minus 0.4em\relax

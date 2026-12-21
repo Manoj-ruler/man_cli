@@ -216,6 +216,14 @@ Table~\ref{tab:claims} summarizes every claim; the population throughout is non-
 \begin{table*}[t]
   \centering
   \small
+  \caption{Claims with 95\% bootstrap intervals, all on non-control queries: 110 and 134 in-scope queries plus the
+  15 and 50 out-of-scope ones. No rule ever rejects a control, and controls are never discordant, so the accuracy
+  $p$-values equal the Holm table's (Appendix~\ref{app:secondary}), which also holds the Holm-family ECE test. Status
+  ``robust'' means the interval excludes zero on both versions; ``fragile'' means the result depends on a few
+  queries. Table~\ref{tab:v021} gives the corrected v0.2.1, where the AUGRC interval reaches zero. The equal-false-rejection row picks each score's threshold on the same data (Section~\ref{sec:ood}).
+  $^\dagger$On the benchmark; on external requests at equal v0.2 cost the hybrid's feature rejects more
+  (Appendix~\ref{app:external}).}
+  \label{tab:claims}
   \setlength{\tabcolsep}{4pt}
   \begin{tabular}{@{}p{0.32\linewidth}p{0.225\linewidth}p{0.225\linewidth}p{0.14\linewidth}@{}}
     \toprule
@@ -235,14 +243,7 @@ Table~\ref{tab:claims} summarizes every claim; the population throughout is non-
     Accuracy, hybrid minus dense (pp; Holm-adj.\ $p$) & +5.5 [0.0, 11.8] (.292) & +8.2 [2.2, 14.2] (.025) & fragile \\
     \bottomrule
   \end{tabular}
-  \caption{Claims with 95\% bootstrap intervals, all on non-control queries: 110 and 134 in-scope queries plus the
-  15 and 50 out-of-scope ones. No rule ever rejects a control, and controls are never discordant, so the accuracy
-  $p$-values equal the Holm table's (Appendix~\ref{app:secondary}), which also holds the Holm-family ECE test. Status
-  ``robust'' means the interval excludes zero on both versions; ``fragile'' means the result depends on a few
-  queries. Table~\ref{tab:v021} gives the corrected v0.2.1, where the AUGRC interval reaches zero. The equal-false-rejection row picks each score's threshold on the same data (Section~\ref{sec:ood}).
-  $^\dagger$On the benchmark; on external requests at equal v0.2 cost the hybrid's feature rejects more
-  (Appendix~\ref{app:external}).}
-  \label{tab:claims}
+  
 \end{table*}
 
 \subsection{The shipped confidence} The published baseline answers 67.3\% of all 150 v0.1 queries correctly (65.5\%
@@ -339,6 +340,9 @@ fusion rule.
 \begin{table}[t]
   \centering
   \small
+  \caption{Non-OOD accuracy (hits/queries, \%), canonical controls excluded. Every system also answers all 25
+  controls correctly (Appendix~\ref{app:secondary}).}
+  \label{tab:acc}
   \setlength{\tabcolsep}{4pt}
   \begin{tabular}{@{}lrr@{}}
     \toprule
@@ -349,9 +353,7 @@ fusion rule.
     Hybrid         & 79/110 (71.8) & 101/134 (75.4) \\
     \bottomrule
   \end{tabular}
-  \caption{Non-OOD accuracy (hits/queries, \%), canonical controls excluded. Every system also answers all 25
-  controls correctly (Appendix~\ref{app:secondary}).}
-  \label{tab:acc}
+  
 \end{table}
 
 \subsection{Risky wrong answers} The case that motivates the audit does occur (Table~\ref{tab:risk}). Classifying each
@@ -370,6 +372,13 @@ OS-level sandbox), all gold commands and 14 of 15 hybrid answers exited successf
 \begin{table}[t]
   \centering
   \small
+  \caption{Returned commands the rule-based classifier rates high or critical risk, how many are wrong answers, and how
+  many of those are shown at the system's maximum confidence band (shipped: 100\%; hybrid: fused score 1.0). As in
+  Table~\ref{tab:claims}, the population is non-control queries (125 and 184, out-of-scope requests included, since a
+  risky command can be returned for any query); no control returns a high- or critical-risk command, so with the
+  controls only the answered counts would change. The classifier misses at least one
+  destructive command, so counts are lower bounds.}
+  \label{tab:risk}
   \setlength{\tabcolsep}{3pt}
   \begin{tabular}{@{}lrrrr@{}}
     \toprule
@@ -382,13 +391,7 @@ OS-level sandbox), all gold commands and 14 of 15 hybrid answers exited successf
     \quad \quad at max.\ conf. & 1 & 1 & 1 & 1 \\
     \bottomrule
   \end{tabular}
-  \caption{Returned commands the rule-based classifier rates high or critical risk, how many are wrong answers, and how
-  many of those are shown at the system's maximum confidence band (shipped: 100\%; hybrid: fused score 1.0). As in
-  Table~\ref{tab:claims}, the population is non-control queries (125 and 184, out-of-scope requests included, since a
-  risky command can be returned for any query); no control returns a high- or critical-risk command, so with the
-  controls only the answered counts would change. The classifier misses at least one
-  destructive command, so counts are lower bounds.}
-  \label{tab:risk}
+  
 \end{table}
 
 \section{Discussion}
@@ -509,6 +512,8 @@ license and our benchmark under CC BY 4.0.
 \begin{table*}[t]
   \centering
   \small
+  \caption{Specification of the research system (the hybrid is a research prototype, not part of the published tool).}
+  \label{tab:spec}
   \setlength{\tabcolsep}{4pt}
   \begin{tabular}{@{}p{0.2\linewidth}p{0.76\linewidth}@{}}
     \toprule
@@ -525,8 +530,7 @@ license and our benchmark under CC BY 4.0.
     Calibrators & Isotonic regression (pooled adjacent violators), Platt scaling, histogram binning (10 bins); fit on development folds only. \\
     \bottomrule
   \end{tabular}
-  \caption{Specification of the research system (the hybrid is a research prototype, not part of the published tool).}
-  \label{tab:spec}
+  
 \end{table*}
 
 \section{Secondary Analyses}
@@ -539,6 +543,11 @@ calibration $p$ is a bootstrap bound (one-sided, resolution $10^{-4}$), so its H
 \begin{table}[t]
   \centering
   \small
+  \caption{Holm-corrected family ($\alpha=0.05$; exploratory). ``OOD rej., detector vs.\ fixed'' is the hybrid detector
+  against the shipped fixed rule. Accuracy and out-of-scope $p$ are two-sided exact McNemar; the calibration $p$ is a
+  one-sided bootstrap bound. The shipped-confidence recalibration and the tuned shipped threshold are not in this
+  family.}
+  \label{tab:holm}
   \setlength{\tabcolsep}{3pt}
   \begin{tabular}{@{}llrrc@{}}
     \toprule
@@ -554,11 +563,7 @@ calibration $p$ is a bootstrap bound (one-sided, resolution $10^{-4}$), so its H
     v0.2 & Calib. ECE reduction & $\leq$0.0001 & $\leq$0.0003 & \textbf{Yes} \\
     \bottomrule
   \end{tabular}
-  \caption{Holm-corrected family ($\alpha=0.05$; exploratory). ``OOD rej., detector vs.\ fixed'' is the hybrid detector
-  against the shipped fixed rule. Accuracy and out-of-scope $p$ are two-sided exact McNemar; the calibration $p$ is a
-  one-sided bootstrap bound. The shipped-confidence recalibration and the tuned shipped threshold are not in this
-  family.}
-  \label{tab:holm}
+  
 \end{table}
 
 \subsection{Bare-keyword sensitivity} Dropping single-token ambiguous queries, or all ambiguous ones (a rule stated before the subset results
@@ -605,6 +610,9 @@ not evidence about unseen commands.
 \begin{table}[t]
   \centering
   \small
+  \caption{Split A (class-stratified) vs.\ Split B (grouped by intent), controls included; hybrid system. For ECE,
+  $\Delta$ is the change in post-calibration ECE (higher is worse). AUROC values are means over folds.}
+  \label{tab:splitb}
   \setlength{\tabcolsep}{3pt}
   \begin{tabular}{@{}llrrr@{}}
     \toprule
@@ -620,9 +628,7 @@ not evidence about unseen commands.
     v0.2 & Calib. ECE & .324$\to$.074 & .324$\to$.101 & $+$0.027 \\
     \bottomrule
   \end{tabular}
-  \caption{Split A (class-stratified) vs.\ Split B (grouped by intent), controls included; hybrid system. For ECE,
-  $\Delta$ is the change in post-calibration ECE (higher is worse). AUROC values are means over folds.}
-  \label{tab:splitb}
+  
 \end{table}
 
 \subsection{Ambiguity and ablation} The ablation configurations are A0 (BM25), A1 (BM25 without the substring bonus),
@@ -693,6 +699,14 @@ accidental substring match; every rule rejects the rest of that group, so its sh
 \begin{table*}[t]
   \centering
   \small
+  \caption{External check on CLINC150 \cite{larson-etal-2019-evaluation}: out-of-scope requests rejected, with
+  95\% intervals (known intents: bootstrap over the 150 intents; outside them: Wilson; $p$: exact McNemar).
+  Thresholds are v0.2's, unchanged; the median of the five per-fold rates is shown, with their range. ``Equal
+  v0.2 cost'': each score's threshold refuses at most 11 of v0.2's 159 in-scope queries (10 for the shipped
+  score, because of a tie). The protocol, including the primary comparison, was frozen before scoring, with no
+  deviations. Removing the 13 intents a stock shell could answer leaves the primary difference at $+$7.5 [4.2,
+  10.9].}
+  \label{tab:external}
   \begin{tabular}{@{}lcc@{}}
     \toprule
     \textbf{Rejected (\%)} & \textbf{Known intents} ($n=4{,}500$) & \textbf{Outside them} ($n=1{,}000$) \\
@@ -706,14 +720,7 @@ accidental substring match; every rule rejects the rest of that group, so its sh
     \quad difference, points & $-$12.5 [$-$16.2, $-$8.9] & $-$17.3 ($p=6\times10^{-19}$) \\
     \bottomrule
   \end{tabular}
-  \caption{External check on CLINC150 \cite{larson-etal-2019-evaluation}: out-of-scope requests rejected, with
-  95\% intervals (known intents: bootstrap over the 150 intents; outside them: Wilson; $p$: exact McNemar).
-  Thresholds are v0.2's, unchanged; the median of the five per-fold rates is shown, with their range. ``Equal
-  v0.2 cost'': each score's threshold refuses at most 11 of v0.2's 159 in-scope queries (10 for the shipped
-  score, because of a tie). The protocol, including the primary comparison, was frozen before scoring, with no
-  deviations. Removing the 13 intents a stock shell could answer leaves the primary difference at $+$7.5 [4.2,
-  10.9].}
-  \label{tab:external}
+  
 \end{table*}
 
 \section{Two-Annotator Study and Benchmark v0.2.1}
@@ -760,6 +767,10 @@ correction ($p=0.070$).
 \begin{table*}[t]
   \centering
   \small
+  \caption{Benchmark v0.2 against the corrected v0.2.1, every analysis re-run with unchanged code (seed 42
+  unless stated; ``in floor'': partitions whose recalibrated ECE is within the noise floor's 95th percentile;
+  ``refused'': in-scope queries rejected).}
+  \label{tab:v021}
   \setlength{\tabcolsep}{3pt}
   \begin{tabular}{@{}lcc@{}}
     \toprule
@@ -784,10 +795,7 @@ correction ($p=0.070$).
     Fixed rule: OOD; refused & 17/50; 0 & 17/50; 0 \\
     \bottomrule
   \end{tabular}
-  \caption{Benchmark v0.2 against the corrected v0.2.1, every analysis re-run with unchanged code (seed 42
-  unless stated; ``in floor'': partitions whose recalibrated ECE is within the noise floor's 95th percentile;
-  ``refused'': in-scope queries rejected).}
-  \label{tab:v021}
+  
 \end{table*}
 
 
